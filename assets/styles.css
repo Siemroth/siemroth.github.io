@@ -457,6 +457,17 @@ h3 {
   color: var(--accent-strong);
 }
 
+.home-news {
+  margin: 1.5rem 0 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.home-news a {
+  color: var(--accent-strong);
+  text-decoration: underline;
+}
+
 .home-fact {
   margin-top: 0;
   padding: 0.85rem 1rem;

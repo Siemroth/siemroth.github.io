@@ -261,6 +261,7 @@ window.SITE_DATA = {
       pubStatus: "Published",
       mediaDate: "2024-01-01",
       mediaItems: [
+        { outlet: "The Observer", url: "https://observer.co.uk/news/business/article/the-economics-of-serendipity-make-the-case-for-office-working" },
         { outlet: "Financial Times", url: "https://www.ft.com/content/12aa378f-9c39-422b-802a-5b182c99a2bc" },
         { outlet: "Marginal Revolution", url: "https://marginalrevolution.com/marginalrevolution/2024/07/italian-work-from-home-data.html" },
         { outlet: "Economic Report of the President 2025", url: "https://www.govinfo.gov/content/pkg/ERP-2025/pdf/ERP-2025.pdf" },
@@ -411,7 +412,7 @@ window.SITE_DATA = {
       ]
     },
     {
-      title: "A Man's World? Consumption-Based Investment in the Mutual Fund Industry",
+      title: "A Man's World: Do Fund Managers Favor Industries Serving Their Own Gender?",
       coauthors: "with Hans Peter Grüner and Alexandra Niessen-Ruenzi",
       pubStatus: "Working Paper",
       year: "2025",
@@ -442,11 +443,14 @@ window.SITE_DATA = {
       coauthors: "with Blanco et al. (crowd project)",
       pubStatus: "Published",
       year: "forthcoming",
-      journal: "Nature Human Behavior",
+      journal: "Nature Human Behaviour",
       journalDetail: "",
       topics: ["Environmental Economics", "Behavioral Economics"],
       methods: ["Experiment", "Crowd Science"],
-      isSelected: false
+      links: [
+        { label: "Published Article", url: "https://doi.org/10.1038/s41562-026-02629-8" }
+      ],
+      abstract: "A carbon price is an effective and cost-efficient policy to mitigate emissions, yet low public acceptance and limited political support remain major barriers to its widespread implementation. This crowdsourced ‘many-designs’ project presents results from 55 behavioural interventions on real-world support for carbon pricing, independently developed by international research teams. By implementing all designs simultaneously with almost 20,000 US residents, this preregistered study shows very small positive but statistically significant effects of behavioural interventions on a set of design-specific proxies of real-world support (Cohen’s d = 0.06; 99.5% confidence interval (CI) 0.001 to 0.124) and on 4 out of 5 common measures of stated support (Cohen’s d values 0.06–0.08; 99.5% CIs from 0.006 to 0.112 and from 0.020 to 0.133; between 1.7 and 2.4 percentage points in increased support across outcomes), including the willingness to endorse a carbon price that internalizes the social costs of US$120 per ton of CO2 emissions (d = 0.06; 99.5% CI 0.012 to 0.118). Furthermore, the results reveal low-to-medium between-study heterogeneity (τ = 0.07–0.12). Lastly, we identify strong overconfidence among research teams regarding the expected effects of their interventions and those of their peers, indicating a miscalibration of community expectations.",
     },
     {
       title: "Are There Manufacturer Differences in Hard-Drive Reliability?",
