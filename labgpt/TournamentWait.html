@@ -1,0 +1,16 @@
+{{ extends 'global/Page.html' }}
+{{ block title }}Waiting for the session to finish{{ endblock }}
+{{ block content }}<div class="wait-screen"><div class="wait-ring" aria-hidden="true"></div><p>You have completed the study. Once all remaining active participants finish, we will calculate the tournament rankings and show your payment.</p><p class="help">Please keep this page open. It will continue automatically. If your connection is interrupted, reload this page.</p><noscript><button class="primary">Check whether results are ready</button></noscript></div>{{ endblock }}
+{{ block scripts }}
+<script>
+let advancing = false;
+window.liveRecv = function(data) {
+    if (data.withdrawn) { window.location.reload(); return; }
+    if (data.ready && !advancing) { advancing = true; document.getElementById('form').submit(); }
+};
+window.addEventListener('DOMContentLoaded', function() {
+    function check() { if (!advancing) { try { liveSend({type: 'status'}); } catch (_) {} } }
+    check(); setInterval(check, 2000);
+});
+</script>
+{{ endblock }}

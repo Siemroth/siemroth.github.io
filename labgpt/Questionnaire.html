@@ -1,0 +1,22 @@
+{{ extends 'global/Page.html' }}
+{{ block title }}A few questions about you{{ endblock }}
+{{ block content }}<div class="reading"><section class="panel"><p>For each slider, click or tap the scale to choose your answer, or use the arrow keys after focusing it. No answer is selected initially.</p><p class="help">Optional demographic questions may be left blank; other demographic questions include a “Prefer not to say” option.</p>{{ formfields }}</section>{{ next_button }}</div>{{ endblock }}
+{{ block styles }}
+<style>
+.survey-slider { margin: 12px 0 24px; }
+.survey-slider input[type=range] { appearance:none; width:100%; height:28px; background:transparent; cursor:pointer; }
+.survey-slider input::-webkit-slider-runnable-track { height:6px; background:var(--line); border-radius:3px; }
+.survey-slider input::-moz-range-track { height:6px; background:var(--line); border-radius:3px; }
+.survey-slider input::-moz-range-progress { background:transparent; }
+.survey-slider input::-webkit-slider-thumb { appearance:none; width:18px; height:18px; margin-top:-6px; border:0; border-radius:50%; background:var(--accent); }
+.survey-slider input::-moz-range-thumb { width:18px; height:18px; border:0; border-radius:50%; background:var(--accent); }
+.survey-slider input.unanswered::-webkit-slider-thumb { opacity:0; }
+.survey-slider input.unanswered::-moz-range-thumb { opacity:0; }
+.survey-slider input.unanswered::-moz-range-progress { background:transparent; }
+.survey-slider input:focus-visible { outline:2px solid var(--accent); outline-offset:6px; }
+.slider-endpoints { display:flex; justify-content:space-between; gap:24px; font-size:.9rem; }
+.slider-endpoints span:last-child { text-align:right; }
+.survey-slider output { display:block; margin-top:8px; color:var(--muted); }
+</style>
+{{ endblock }}
+{{ block scripts }}<script src="{{ static 'labgpt/questionnaire.js' }}?v=20261017-1"></script>{{ endblock }}

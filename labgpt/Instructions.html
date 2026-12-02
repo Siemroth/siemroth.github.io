@@ -1,0 +1,34 @@
+{{ extends 'global/Page.html' }}
+{{ block title }}{{ endblock }}
+{{ block content }}
+<div class="reading">
+ <div class="intro"><div class="eyebrow">Before you begin</div><h1>Welcome</h1><p class="muted">In this experiment you are asked to answer questions by choosing one out of four possible answer options. <strong>You do not need specialist knowledge to answer</strong>: use only the information provided.</p></div>
+ <section class="panel"><h2>What you will do</h2>
+  <div class="step"><span class="step-number">1</span><div><strong>Five opening questions</strong>{{ if has_ai }}<p>Answer these on your own, without LabGPT.</p>{{ endif }}</div></div>
+  <div class="step"><span class="step-number">2</span><div><strong>Three blocks of five questions</strong>{{ if has_ai }}<p>LabGPT is available during these 15 questions at a small cost.</p>{{ endif }}</div></div>
+  <div class="step"><span class="step-number">3</span><div><strong>Five closing questions</strong><p>{{ if has_ai }}Answer these without LabGPT. {{ endif }}Finish with a short questionnaire.</p></div></div>
+ </section>
+ <section class="panel"><h2>Answering a question</h2><p>The answer letters A, B, C, and D are available immediately. You can select and submit a letter without viewing the question. Click <strong>Show question</strong> to reveal the question and the text of its four answer options. Choose A, B, C, or D, then click <strong>Submit answer</strong>. Once submitted, an answer cannot be changed. You will see your results only at the end of the experiment.</p>
+ {{ if pressure }}<p>You have <strong>{{ seconds }} seconds for each of the 25 questions</strong>. The countdown begins <strong>as soon as each question page opens</strong>, before you click any buttons. It continues until you submit or time runs out, including while the question is concealed and after refreshing the page. The screens between blocks are untimed. When time runs out, your selected answer is submitted automatically. An unanswered question counts as incorrect.</p>{{ else }}<p>There is no time limit for individual questions.</p>{{ endif }}
+ </section>
+ {{ if has_ai }}<section class="panel"><h2>Using LabGPT</h2><p>LabGPT provides AI-generated answers and explanations. <strong>AI can make mistakes.</strong> Your LabGPT has a correctness rate of 40%, 60%, or 80%, each equally likely. This rate stays the same throughout the study: in each block of five questions, its answers to 2, 3, or 4 questions, respectively, are correct, whether or not you use LabGPT. You will not be told which correctness rate you have. You can answer without LabGPT, or choose one of these actions:</p><ul><li><strong>Ask LabGPT</strong> ({{ ai_cost }}): read its suggested answer and explanation, then choose and submit your own answer. You can agree or disagree.</li><li><strong>Delegate to LabGPT</strong> ({{ ai_cost }}): after you confirm, its answer is submitted for you and you move on to the next question. You can delegate without viewing the question. You cannot overturn its answer.</li></ul><p>You can use only one of these actions per question. Using LabGPT in either way costs {{ ai_cost }} <strong>only if that question is selected for payment</strong>. If selected, the fee is deducted from your endowment even if you disagree with its answer, your answer is incorrect, or the question earns nothing. There is no LabGPT fee for questions that are not selected.</p></section>{{ endif }}
+ <section class="panel"><h2>How payment works</h2><p>You receive <strong>{{ participation_fee }}</strong> for taking part, plus an additional <strong>{{ endowment }}</strong> endowment{{ if has_ai }} from which any LabGPT charges on selected questions are deducted{{ endif }}.</p>
+ <p>
+  In addition, two different questions will be selected at random from all 25.
+  {{ if tournament }}
+   You compete against five other participants in this session.
+   {{ if has_ai }}All five also have access to LabGPT.{{ endif }} </p>
+ <p>
+   If you finish in the top half of your group by correct answers across all 25 questions, then each selected correct answer earns <strong>{{ double_reward }}</strong>.
+   A selected incorrect answer earns nothing, even if you finish in the top half.
+   If you finish outside the top half, both selected questions pay zero. Ties are resolved randomly.
+  {{ else }}
+   Each selected correct answer earns <strong>{{ reward }}</strong>.
+  {{ endif }}
+ </p>
+ <p>A third, different question earns <strong>{{ reward }}</strong> if correct{{ if tournament }}, regardless of your tournament rank{{ endif }}.</p>
+
+ <p class="help">No question results or payment outcomes are revealed until the end of the study.</p></section>
+ <div class="actions"><button class="primary otree-btn-next">Begin the study <span aria-hidden="true">→</span></button></div>
+</div>
+{{ endblock }}

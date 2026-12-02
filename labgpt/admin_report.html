@@ -1,0 +1,21 @@
+<h3>Tournament participation</h3>
+{{ if withdrawal_report.tournament }}
+<p>Active: {{ withdrawal_report.active_count }}. Finished: {{ withdrawal_report.ready_count }}.</p>
+{{ if withdrawal_report.frozen }}
+<p class="alert alert-info">Rankings and payments are finalized. Membership and payments are locked.</p>
+{{ else }}
+<p>Keep temporarily disconnected participants active; they can resume using their existing link. Mark only permanent withdrawals. Withdrawing the last unfinished participant may immediately finalize rankings and payments.</p>
+{{ endif }}
+<p>Withdrawn participants require a manual payment decision; they are excluded from automatic payment totals.</p>
+<table class="table"><tr><th>Number</th><th>Code / label</th><th>Status</th><th>Withdrawal</th></tr>
+{{ for row in withdrawal_report.rows }}
+<tr data-participant="{{ row.code }}"><td>{{ row.number }}</td><td>{{ row.code }} {{ row.label }}</td><td>{{ row.status }}</td><td>
+{{ if row.can_withdraw }}
+<form method="post">{{ csrftoken }}
+<input type="hidden" name="action" value="withdraw"><input type="hidden" name="participant_code" value="{{ row.code }}">
+<input name="reason" required maxlength="500" placeholder="Reason for withdrawal" aria-label="Reason for withdrawal">
+<label><input type="checkbox" name="confirm" value="yes" required> Permanent withdrawal</label>
+<button class="btn btn-danger" type="submit">Mark withdrawn</button></form>
+{{ else }}{{ row.reason }}{{ endif }}
+</td></tr>{{ endfor }}</table>
+{{ else }}<p>Researcher withdrawal controls apply to tournament sessions.</p>{{ endif }}

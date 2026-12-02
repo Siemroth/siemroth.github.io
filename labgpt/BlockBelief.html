@@ -1,0 +1,22 @@
+{{ extends 'global/Page.html' }}
+{{ block title }}End of the question block{{ endblock }}
+{{ block content }}
+<div class="reading">
+ <section class="panel">
+  {{ if task_complete }}
+  <p>You have completed all 25 questions. Continue to the final part of the study.</p>
+  {{ else }}
+  <p>You have completed this block of five questions.</p>
+  {{ if ai_next_block }}<p>LabGPT is available for the next block of five questions.</p>{{ endif }}
+  {{ if pressure }}<p>The countdown for the next question starts as soon as you continue. Each question’s countdown starts when its page opens.</p>{{ endif }}
+  {{ endif }}
+  {{ if collect_ai_belief }}
+  <h2>How many LabGPT answers were correct?</h2>
+  <p>Consider all 15 questions in the three main blocks you just completed, including any where you did not use LabGPT. Estimate how many of the LabGPT answers to these 15 questions were correct.</p>
+  <p class="help">Enter a whole number from 0 to 15: 0 means none were correct; 15 means all were correct. You will not receive feedback yet.</p>
+  {{ formfield 'block_correct_estimate' }}
+  {{ endif }}
+ </section>
+ {{ next_button }}
+</div>
+{{ endblock }}

@@ -1,0 +1,73 @@
+{% extends "otree/Session.html" %}
+{% block content %}
+  {{ super() }}
+  <div class="container" style='max-width:970px'>
+
+    <br>
+    <h3>Session</h3>
+    <table class="table">
+      <tr>
+        <th>Session config</th>
+        <td>{{ session.config.name }}</td>
+      </tr>
+
+      <tr>
+        <th>Session code</th>
+        <td style="font-family: 'Courier New'">{{ session.code }}</td>
+      </tr>
+
+      <tr>
+        <th>Participation fee</th>
+        <td>{{ participation_fee }}</td>
+      </tr>
+
+    </table>
+
+    <h3>Participants</h3>
+
+
+    <table class="table table-striped">
+      <tr>
+        <th>Code</th>
+        <th>Label</th>
+        {{ if labgpt_payment_rows != None }}<th>Seat number</th>{{ endif }}
+        <th>Progress</th>
+        <th>Status</th>
+        <th>Payoff (bonus)</th>
+        <th>Total</th>
+      </tr>
+
+      {{ if labgpt_payment_rows != None }}
+      {{ for p in labgpt_payment_rows }}
+      <tr><td>{{ p.code }}</td><td>{{ p.label }}</td><td>{{ p.seat_number }}</td><td>{{ p.progress }}</td><td>{{ p.status }}</td>
+      {{ if p.automatic }}<td>{{ p.bonus }}</td><td>{{ p.total }}</td>{{ else }}<td>&mdash;</td><td>&mdash;</td>{{ endif }}</tr>
+      {{ endfor }}
+      {{ else }}
+      {% for p in participants %}
+        <tr>
+          <td style="font-family: 'Courier New'">{{ p.code }}</td>
+          <td>{{ p.label || "" }}</td>
+          <td>{{ p.current_page_() }}</td>
+          <td>{{ p.status }}</td>
+          <td>{{ p.payoff_in_real_world_currency() }}</td>
+          <td>{{ p.payoff_plus_participation_fee() }}</td>
+        </tr>
+      {% endfor %}
+      {{ endif }}
+
+    </table>
+
+    {{ if labgpt_payment_rows != None }}<p>Totals include finalized automatic payments only. Withdrawn participants require a manual payment decision.</p>{{ endif }}
+    <h3>Summary</h3>
+    <table class="table">
+      <tr>
+        <th>Total payments</th>
+        <td>{{ total_payments }}</td>
+      </tr>
+      <tr>
+        <th>Mean payment</th>
+        <td>{{ mean_payment }}</td>
+      </tr>
+    </table>
+  </div>
+{% endblock %}

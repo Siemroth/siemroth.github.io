@@ -1,0 +1,34 @@
+{{ extends 'global/Page.html' }}
+{{ block title }}{{ endblock }}
+{{ block content }}
+<div class="topbar"><div><div class="eyebrow">{{ phase }}</div><h1 style="font-size:1.7rem;margin:0">Question {{ round_number }} <span class="muted">/ 25</span></h1></div>{{ if pressure }}<div class="pill timer" id="clock" aria-label="Question timer">Connecting…</div>{{ endif }}</div>
+<div class="progress-track" role="progressbar" aria-valuenow="{{ round_number }}" aria-valuemin="1" aria-valuemax="25" aria-label="Question progress"><div class="progress-fill" style="width:{{ progress }}%"></div></div>
+<input type="hidden" name="answer" id="answer" value="">
+<div class="grid {{ if not ai_available }}solo{{ endif }}">
+ <section class="panel" aria-label="Question">
+  <div class="eyebrow">Your question</div>
+  <div id="unrevealed" class="placeholder"><p>{{ if pressure }}Your countdown has started.{{ else }}The question is ready when you are.{{ endif }}</p><button type="button" id="reveal" class="primary" disabled>Show question</button></div>
+  <div id="question" hidden><div id="prompt" class="question-text"></div></div>
+  <div id="options" class="options" role="radiogroup" aria-label="Choose your answer"></div><div class="actions"><button class="primary" id="submit-answer" disabled>Submit answer <span aria-hidden="true">→</span></button></div>
+ </section>
+ {{ if ai_available }}
+ <aside class="panel" aria-label="LabGPT assistant">
+  <div class="assistant-title"><span class="brand-icon" aria-hidden="true">✳</span><div><h2>LabGPT</h2><span class="assistant-id">AI assistant</span></div></div>
+  <div id="assistant-empty" class="placeholder"><p>Need another perspective?</p><p class="help">Ask for an answer and explanation, or let LabGPT answer for you.</p></div>
+  <div id="thinking" class="thinking" hidden aria-label="LabGPT is responding"><i></i><i></i><i></i><span style="margin-left:8px">LabGPT is responding</span></div>
+  <div id="response" hidden aria-busy="false"><div id="ai-heading" class="answer-heading"></div><div id="explanation" class="explanation"></div></div>
+  <div class="actions" id="ai-actions"><button type="button" id="ask" disabled>Ask LabGPT · {{ ai_cost }}</button><button type="button" id="delegate" disabled>Delegate · {{ ai_cost }}</button></div>
+  <p id="ai-note" class="help" style="margin-top:12px">Delegate submits LabGPT’s answer after you confirm.</p>
+ </aside>
+ <dialog id="delegate-confirmation" aria-labelledby="delegate-confirmation-title" aria-describedby="delegate-confirmation-detail">
+  <h2 id="delegate-confirmation-title">Are you sure you want to submit the LabGPT answer?</h2>
+  <p id="delegate-confirmation-detail">Selecting Yes submits LabGPT’s answer. The {{ ai_cost }} fee is charged only if this question is selected for payment, even if it earns nothing. You cannot change it afterwards.</p>
+  <div class="actions"><button type="button" id="confirm-delegate" class="primary">Yes</button><button type="button" id="cancel-delegate" autofocus>Cancel</button></div>
+ </dialog>
+ {{ endif }}
+</div>
+<div id="status" class="status" role="status" aria-live="polite">Connecting to the study…</div>
+<button type="button" id="retry" hidden>Reconnect</button>
+<noscript><div class="alert-danger">JavaScript is required for this study. Enable JavaScript and reload this page.</div></noscript>
+{{ endblock }}
+{{ block scripts }}<script src="{{ static 'labgpt/question.js' }}?v=20261021-1"></script>{{ endblock }}

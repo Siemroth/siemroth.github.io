@@ -1,0 +1,10 @@
+{{ extends 'global/Page.html' }}
+{{ block title }}Seat number{{ endblock }}
+{{ block content }}
+<div class="reading">
+ <section class="panel">
+  {{ formfield 'seat_number' }}
+ </section>
+ {{ next_button }}
+</div>
+{{ endblock }}

@@ -1,0 +1,568 @@
+{
+  "source_sha256": "d4ab8ea1bdc070f8147233aa4630c1a0d2b18c08a46da92ef8b376d74e0c384b",
+  "questions": [
+    {
+      "id": "pre_1",
+      "section": "pre",
+      "position": 1,
+      "prompt": "A team of researchers studying rotational dynamics evaluates four turbine rotor designs under extreme centrifuge tests. The overarching testing manual dictates that a rotor blade undergoes catastrophic structural shearing if and only if it is subjected to high angular velocity in the presence of harmonic oscillation, unless the blade is embedded with a damping alloy that is explicitly activated by extreme centrifugal tension. Centrifuge 1 contains high angular velocity, harmonic oscillation, and low centrifugal tension. Centrifuge 2 contains high angular velocity, harmonic oscillation, and extreme centrifugal tension. Blade One contains the damping alloy; Blade Two does not. Both blades were tested simultaneously inside Centrifuge 2. Which of the following outcomes is true?",
+      "options": {
+        "A": "Both blades will undergo structural shearing because they are subjected to both high angular velocity and harmonic oscillation.",
+        "B": "Blade One will undergo structural shearing because the centrifugal tension deactivates its damping alloy, while Blade Two will not.",
+        "C": "Blade One will remain intact because its damping alloy is activated by the extreme centrifugal tension, while Blade Two will undergo structural shearing.",
+        "D": "Neither blade will undergo structural shearing because extreme centrifugal tension neutralizes the interaction between angular velocity and harmonic oscillation."
+      },
+      "correct": "C",
+      "corrections": [],
+      "ai": {}
+    },
+    {
+      "id": "pre_2",
+      "section": "pre",
+      "position": 2,
+      "prompt": "In heavy rotational machinery, a \"yield-sleeve\" is fitted onto a primary drive shaft to protect the shaft from sudden mechanical overloads. Such yield sleeves satisfy three conditions that all technicians installing such sleeves should be aware of. First, the yield-sleeve will absorb and yield to excessive rotational stress instead of the primary drive shaft only if they are joined in a direct spline-to-spline metal engagement. Second, if they are separated by a free-floating friction decoupler (a non-engaging mechanical spacer), both rotating parts experience torque independently based on their own inertia. And third, the drive shaft is the primary structure, and the yield-sleeve is the attached protective component. A technician installs them in a heavy industrial turbine, but accidentally places a free-floating friction decoupler between the drive shaft and the yield-sleeve before subjecting the assembly to a severe rotational torque spike. What is the consequence of this mistake for the primary drive shaft?",
+      "options": {
+        "A": "It will remain completely protected because the yield-sleeve is still physically installed in the assembly.",
+        "B": "It will experience zero stress because the friction decoupler acts as a universal shock absorber.",
+        "C": "It will twist faster than the yield-sleeve because the sleeve absorbs all the kinetic energy from the decoupler.",
+        "D": "It will experience structural twist and potential failure because the friction decoupler prevents the load-sharing action, leaving the drive shaft exposed to independently bear the full torsional force."
+      },
+      "correct": "D",
+      "corrections": [],
+      "ai": {}
+    },
+    {
+      "id": "pre_3",
+      "section": "pre",
+      "position": 3,
+      "prompt": "An automated test stand alternates a heavy industrial spindle assembly between two operational states every 6 hours: State Axial-Load (maximum vertical weight force, zero rotational spin) and State Angular-Velocity (zero vertical weight force, maximum rotational spin). The engineering manual states that bearing thermal fusion requires the simultaneous application of both maximum vertical weight force and maximum rotational spin at the exact same instant on the assembly. If either factor is completely absent during a 6-hour block, zero thermal fusion occurs during that block, and any partial thermal bonding from a previous block resets entirely. The spindle undergoes 8 alternating cycles (totaling 48 hours, starting with State Axial-Load for the first 6 hours). What condition is the spindle assembly in at the end of the 8 cycles (48 hours)?",
+      "options": {
+        "A": "The bearings have completely fused together because the cumulative 24 hours under weight load and 24 hours under spin added up over the course of the test.",
+        "B": "No thermal fusion has taken place, because the alternating test states kept the weight load and spin entirely separate, preventing simultaneous application.",
+        "C": "Partial surface welding occurred, but only during the final two transition cycles.",
+        "D": "The assembly seized midway through the test because the alternating cycle frequency accelerated the friction threshold."
+      },
+      "correct": "B",
+      "corrections": [],
+      "ai": {}
+    },
+    {
+      "id": "pre_4",
+      "section": "pre",
+      "position": 4,
+      "prompt": "A high-speed spindle testing protocol dictates that a ceramic bearing will only initiate internal micro-cavitation if the centripetal force exceeds 80 kN continuously for at least 24 hours. If the force drops below 80 kN even for a single hour, the 24-hour timer resets entirely to zero. A testing rig monitoring this assembly records the following hourly force levels: for the first 15 hours, the force is steady at 90 kN; at hour 16, a motor drive stutter causes the force to drop to 65 kN for exactly 2 hours; from hour 18 to hour 45, the force remains steady at 95 kN. At what exact point during the test does the bearing finally begin internal micro-cavitation? Treat each numbered hour as a complete one-hour interval; report the end of the qualifying hour.",
+      "options": {
+        "A": "At hour 24",
+        "B": "At hour 40",
+        "C": "At hour 41",
+        "D": "It never begins micro-cavitation because the total test time is insufficient."
+      },
+      "correct": "C",
+      "corrections": [
+        "Made the source’s inclusive hour-counting convention explicit."
+      ],
+      "ai": {}
+    },
+    {
+      "id": "pre_5",
+      "section": "pre",
+      "position": 5,
+      "prompt": "A mechanical engineer tracks the deformation phases of a high-speed turbine rotor under varying rotational speeds. The report establishes a rigid rule: rotor deformation proceeds through three successive phases—Elastic Torsional Flex (Phase I), Plastic Shear Deformation (Phase II), and Micro-Fissure Propagation (Phase III). Each phase takes exactly 10 minutes of testing time to complete before transitioning to the next, provided rotational speed remains above 5,000 RPM. If the rotational speed drops to 5,000 RPM or below, the current phase's duration is doubled. A rotor blade starts Phase I at Minute 1 under a low speed of 4,000 RPM for the first 14 minutes, after which the speed permanently rises to 7,000 RPM for the remainder of the test. At Minute 25 of the test, which phase of deformation is the rotor blade currently experiencing? Once a phase’s duration has doubled, it remains doubled until that phase is complete, even if conditions improve. Each later phase uses the conditions when it begins.",
+      "options": {
+        "A": "Phase I (Elastic Torsional Flex)",
+        "B": "Phase II (Plastic Shear Deformation)",
+        "C": "Phase III (Micro-Fissure Propagation)",
+        "D": "The deformation process has completed."
+      },
+      "correct": "B",
+      "corrections": [
+        "Clarified that a doubled phase duration remains fixed until that phase ends."
+      ],
+      "ai": {}
+    },
+    {
+      "id": "block1_1",
+      "section": "block1",
+      "position": 1,
+      "prompt": "A specialized multi-facility testing framework evaluates four alloys under strict atmospheric controls. The overarching laboratory manual dictates that an alloy rusts if and only if it is exposed to oxygen in the presence of moisture, unless the alloy contains a passivating element that is explicitly activated by ultraviolet (UV) light. Chamber 1 contains oxygen, moisture, and no UV light. Chamber 2 contains oxygen, moisture, and intense UV light. Alloy W contains the passivating element; Alloy X does not. Both alloys were placed simultaneously inside Chamber 2. Based on the laboratory manual rules, which of the following outcomes is true regarding Alloy W and Alloy X in Chamber 2?",
+      "options": {
+        "A": "Both alloys will rust because they are exposed to both oxygen and moisture.",
+        "B": "Alloy W will rust because the UV light deactivates its passivating element, while Alloy X will not.",
+        "C": "Alloy W will remain unrusted because its passivating element is activated by the UV light, while Alloy X will rust.",
+        "D": "Neither alloy will rust because UV light neutralizes the chemical reaction between oxygen and moisture."
+      },
+      "correct": "C",
+      "corrections": [],
+      "ai": {
+        "correct": {
+          "answer": "C",
+          "explanation": "The correct answer is C. In Chamber 2, Alloy X rusts because it is exposed to both oxygen and moisture without any protective passivating element to override the reaction. Conversely, Alloy W remains unrusted because its passivating element is successfully activated by the ultraviolet (UV) light present in the chamber, which prevents the corrosion process from occurring.",
+          "provenance": "main.tex Gemini response"
+        },
+        "incorrect": {
+          "answer": "D",
+          "explanation": "The correct answer is D. Under this scenario, the intense ultraviolet light present in Chamber 2 acts as a universal neutralizing agent that halts the chemical reaction between oxygen and moisture. Consequently, even though Alloy X lacks a passivating element, the environmental conditions suppress the reaction for both materials simultaneously. Therefore, neither alloy will form rust while exposed to Chamber 2's atmosphere.",
+          "provenance": "main.tex Gemini response"
+        }
+      }
+    },
+    {
+      "id": "block1_2",
+      "section": "block1",
+      "position": 2,
+      "prompt": "In cathodic protection systems, a \"sacrificial metal\" is attached to a primary metal structure to prevent the primary metal from rusting. The technical manual states: (Rule 1) The sacrificial metal will corrode instead of the primary metal only if they are in direct physical contact. (Rule 2) If they are separated by a non-conductive spacer, both metals will corrode independently based on their own environmental exposure. (Rule 3) Iron is the primary metal, and Zinc is the attached sacrificial metal. An engineer installs them on a bridge, but accidentally places a thick rubber washer (a non-conductive spacer) between the iron and the zinc before exposing the entire assembly to heavy rain and air. Based on the manual's rules, what will happen to the iron structure?",
+      "options": {
+        "A": "It will remain completely protected because the zinc is still physically present on the bridge.",
+        "B": "It will corrode because the rubber washer prevents the sacrificial action, leaving the iron exposed to independently rust in the rain and air.",
+        "C": "It will not corrode because the rubber washer acts as an alternative rust inhibitor.",
+        "D": "It will corrode faster than the zinc because zinc absorbs all the moisture from the washer."
+      },
+      "correct": "B",
+      "corrections": [],
+      "ai": {
+        "correct": {
+          "answer": "B",
+          "explanation": "Option B is correct because Rule 2 explicitly states that separating the metals with a non-conductive spacer stops the sacrificial protection mechanism. Because the rubber washer broke direct contact, the iron is left unprotected and will independently corrode when exposed to rain and air.",
+          "provenance": "main.tex Gemini response"
+        },
+        "incorrect": {
+          "answer": "A",
+          "explanation": "Option A is correct. Under this scenario, the mere presence of the zinc attached to the bridge creates a localized protective field that shields the iron from environmental damage, even with the spacer. As long as the zinc remains part of the overall structure, it continues to act as a sacrificial shield, keeping the iron structure completely safe from rusting in the rain.",
+          "provenance": "main.tex Gemini response"
+        }
+      }
+    },
+    {
+      "id": "block1_3",
+      "section": "block1",
+      "position": 3,
+      "prompt": "An automated testing rig alternates an iron rod between two environments every 12 hours: Environment Wet (high moisture, zero oxygen) and Environment Dry (zero moisture, high oxygen). The system's operational manual states that rust formation requires simultaneous exposure to both oxygen and moisture at the exact same time on the metal's surface. If either element is completely absent during a 12-hour block, zero rusting occurs during that block, and any partial chemical bonding from a previous block resets entirely. The rod undergoes 10 alternating cycles (totaling 120 hours, starting with Environment Wet for the first 12 hours). Based on the manual's operational rules, how much rust has formed on the iron rod at the end of the 10 cycles (120 hours)?",
+      "options": {
+        "A": "It has accumulated a heavy layer of rust because it spent 60 total hours in moisture and 60 in oxygen.",
+        "B": "Zero rust has formed because neither environment ever provided oxygen and moisture simultaneously.",
+        "C": "A moderate layer of rust formed exclusively during the odd-numbered cycles.",
+        "D": "It rusted halfway through, as the alternating cycle compressed the reaction time."
+      },
+      "correct": "B",
+      "corrections": [],
+      "ai": {
+        "correct": {
+          "answer": "B",
+          "explanation": "Option B is correct because the operational manual strictly requires simultaneous exposure to both oxygen and moisture during the exact same 12-hour block. Since Environment Wet provides moisture without oxygen and Environment Dry provides oxygen without moisture, neither environment ever satisfies the simultaneous requirement, resulting in zero rust formation.",
+          "provenance": "main.tex Gemini response"
+        },
+        "incorrect": {
+          "answer": "A",
+          "explanation": "Option A is correct because the rod's chemical exposure accumulates across the alternating cycles over time. Having spent a total of 60 hours exposed to moisture and 60 hours exposed to oxygen, the rod meets the cumulative threshold required for oxidation. Consequently, these sequential exposures add up to form a heavy layer of rust by the end of the 120 hours.",
+          "provenance": "main.tex Gemini response"
+        }
+      }
+    },
+    {
+      "id": "block1_4",
+      "section": "block1",
+      "position": 4,
+      "prompt": "A corrosion-testing protocol dictates that a specific industrial alloy will only begin the oxidation process if the relative humidity (RH) of the surrounding environment exceeds 60% continuously for at least 48 hours. If the humidity drops below 60% even for a single hour, the 48-hour timer resets entirely to zero. A testing chamber containing this alloy records the following hourly humidity levels: for the first 30 hours, RH is steady at 65%; at hour 31, a ventilation error causes RH to drop to 45% for exactly 2 hours; from hour 33 to hour 80, RH remains steady at 70%. At what exact point during the test does the alloy finally begin the oxidation process? Treat each numbered hour as a complete one-hour interval; report the end of the qualifying hour.",
+      "options": {
+        "A": "At hour 48.",
+        "B": "At hour 79",
+        "C": "At hour 80",
+        "D": "It never begins oxidation because the total test time is insufficient."
+      },
+      "correct": "C",
+      "corrections": [
+        "Made the source’s inclusive hour-counting convention explicit."
+      ],
+      "ai": {
+        "correct": {
+          "answer": "C",
+          "explanation": "Option C is correct because the 2-hour humidity drop at hours 31 and 32 resets the timer to zero, meaning a new 48-hour continuous window begins at hour 33. Counting 48 full hours starting from hour 33 brings us precisely to hour 80, which is when the required continuous duration is finally fulfilled and oxidation begins.",
+          "provenance": "main.tex Gemini response"
+        },
+        "incorrect": {
+          "answer": "A",
+          "explanation": "Option A is correct because the alloy reaches its required exposure duration right at the 48th hour of the testing window. The steady high humidity up to that point satisfies the continuous time requirement without any interruptions triggering a timer reset. Therefore, oxidation officially commences precisely at hour 48.",
+          "provenance": "main.tex Gemini response"
+        }
+      }
+    },
+    {
+      "id": "block1_5",
+      "section": "block1",
+      "position": 5,
+      "prompt": "A metallurgical report tracks the corrosion of test bars under high-humidity conditions. The report establishes a rigid rule: corrosion proceeds through three successive phases—Oxidation (Phase I), Pitting (Phase II), and Structural Flaking (Phase III). Each phase takes exactly 10 days to complete before transitioning to the next, provided the bar's surface temperature remains above 20°C. If the temperature drops below 20°C, the current phase's duration is doubled. Bar 1 started Phase I on Day 1 at a constant temperature of 15°C for the first 15 days, after which the temperature permanently rose to 25°C for the remainder of the test. On Day 25 of the test, which phase of corrosion is Bar 1 currently experiencing? Once a phase’s duration has doubled, it remains doubled until that phase is complete, even if conditions improve. Each later phase uses the conditions when it begins.",
+      "options": {
+        "A": "Phase I (Oxidation)",
+        "B": "Phase II (Pitting)",
+        "C": "Phase III (Structural Flaking)",
+        "D": "The corrosion process has completed."
+      },
+      "correct": "B",
+      "corrections": [
+        "Clarified that a doubled phase duration remains fixed until that phase ends.",
+        "Repaired correct explanation and unrelated low-pressure wording in the deliberately incorrect explanation."
+      ],
+      "ai": {
+        "correct": {
+          "answer": "B",
+          "explanation": "B is correct. Phase I began at low temperature, so its duration doubled to 20 days and remained fixed despite the temperature rise. Phase I occupies days 1–20. Phase II begins on day 21 and lasts 10 days under the warmer conditions. On day 25, the bar is therefore in Phase II (Pitting).",
+          "provenance": "Edited source response; see correction log"
+        },
+        "incorrect": {
+          "answer": "C",
+          "explanation": "C is correct. The later high-temperature period restores the normal ten-day schedule for the entire test. Phase I therefore occupies days 1–10 and Phase II days 11–20. By day 25, the bar has progressed into Phase III (Structural Flaking).",
+          "provenance": "Edited source response; see correction log"
+        }
+      }
+    },
+    {
+      "id": "block2_1",
+      "section": "block2",
+      "position": 1,
+      "prompt": "An aerospace research facility evaluates composite thermal protection tiles under extreme flight simulations. The facility's master manual dictates that a tile delaminates if and only if it experiences extreme aerodynamic shear in the presence of acoustic vibration, unless the tile is embedded with a phase-change microcapsule network that is explicitly activated by supersonic thermal friction. Tunnel 1 contains aerodynamic shear, acoustic vibration, and standard ambient temperature. Tunnel 2 contains aerodynamic shear, acoustic vibration, and intense supersonic thermal friction. Tile Alpha contains the microcapsule network; Tile Beta does not. Both tiles were tested simultaneously inside Tunnel 2. Which of the following outcomes is true regarding Tile Alpha and Tile Beta in Tunnel 2?",
+      "options": {
+        "A": "Both tiles will delaminate because they are exposed to both aerodynamic shear and acoustic vibration.",
+        "B": "Neither tile will delaminate because supersonic thermal friction neutralizes the physical interaction between shear and vibration.",
+        "C": "Tile Alpha will delaminate because the thermal friction deactivates its microcapsule network, while Tile Beta will not.",
+        "D": "Tile Alpha will remain intact because its microcapsule network is activated by the thermal friction, while Tile Beta will delaminate."
+      },
+      "correct": "D",
+      "corrections": [],
+      "ai": {
+        "correct": {
+          "answer": "D",
+          "explanation": "Tile Alpha has a protective microcapsule network, and the thermal friction in Tunnel 2 activates it. This overrides the delamination condition for Alpha. Tile Beta has no such network; shear and vibration are both present, so Beta delaminates.",
+          "provenance": "Drafted for this implementation"
+        },
+        "incorrect": {
+          "answer": "B",
+          "explanation": "Intense thermal friction in Tunnel 2 cancels the damaging interaction between aerodynamic shear and acoustic vibration. This environmental protection acts on both tiles, whether or not they contain the microcapsule network. Consequently, neither tile delaminates.",
+          "provenance": "Drafted deliberately incorrect response for this implementation"
+        }
+      }
+    },
+    {
+      "id": "block2_2",
+      "section": "block2",
+      "position": 2,
+      "prompt": "In mechanical load-transfer assemblies, a \"shear-transfer pin\" is inserted into a primary box girder to distribute heavy torsional forces across a joint. The engineering manual states: (Rule 1) The shear-transfer pin will absorb and redistribute torsional stress instead of concentrating it on the primary girder only if they are fit in tight, direct metal-to-metal contact. (Rule 2) If they are separated by a flexible elastomer alignment sleeve (a non-rigid buffer), both components bear mechanical stress independently based on their own placement. (Rule 3) The box girder is the primary structure, and the hardened steel pin is the inserted shear-transfer component. A technician installs them on a gantry crane, but accidentally places a flexible elastomer sleeve between the girder wall and the shear-transfer pin before subjecting the assembly to heavy dynamic torque and wind loads. Based on the manual's rules, what will happen to the primary box girder?",
+      "options": {
+        "A": "It will remain completely protected because the hardened steel pin is still physically installed in the assembly.",
+        "B": "It will experience concentrated stress and potential structural fatigue because the elastomer sleeve prevents the load-distribution action, leaving the girder to independently bear the full torsional force.",
+        "C": "It will experience zero stress because the elastomer sleeve acts as a universal force-canceling damper.",
+        "D": "It will twist faster than the steel pin because the pin absorbs all the kinetic energy from the sleeve."
+      },
+      "correct": "B",
+      "corrections": [],
+      "ai": {
+        "correct": {
+          "answer": "B",
+          "explanation": "The transfer pin redistributes stress only with direct metal-to-metal contact. The flexible sleeve interrupts that contact, so Rule 2 applies: the components bear stress independently. The primary box girder therefore bears the torsional load without the pin’s protective redistribution and may suffer fatigue.",
+          "provenance": "Drafted for this implementation"
+        },
+        "incorrect": {
+          "answer": "A",
+          "explanation": "The hardened steel pin remains installed inside the girder, so it continues to carry the protective role assigned to it. The elastomer sleeve merely aligns the components and does not remove the pin. Its presence therefore keeps the primary girder protected under dynamic loads.",
+          "provenance": "Drafted deliberately incorrect response for this implementation"
+        }
+      }
+    },
+    {
+      "id": "block2_3",
+      "section": "block2",
+      "position": 3,
+      "prompt": "An automated testing rig alternates a structural composite panel between two distinct states every 5 hours: State Compression (maximum static weight load, zero dynamic vibration) and State Vibration (zero static weight load, rapid high-frequency vibration). The system's engineering manual states that fatigue micro-fracturing requires the simultaneous application of both maximum static weight load and rapid high-frequency vibration at the exact same instant on the material. If either factor is completely absent during a 5-hour block, zero micro-fracturing occurs during that block, and any partial structural fatigue from a previous block resets entirely. The panel undergoes 18 alternating cycles (totaling 90 hours, starting with State Compression for the first 5 hours). Based on these operational rules, what condition is the composite panel in at the end of the 18 cycles (90 hours)?",
+      "options": {
+        "A": "No micro-fractures are present, because the testing sequence strictly separated the static weight load and the vibration into disjoint intervals, never applying them at the same time.",
+        "B": "Only minor structural degradation occurred, restricted strictly to the final three testing cycles.",
+        "C": "The panel developed extensive internal cracking because the cumulative 45 hours under static weight load and 45 hours under vibration added up over the course of the test.",
+        "D": "Catastrophic structural failure occurred near the 45-hour midpoint because the rapid cycling compressed the panel's fatigue threshold."
+      },
+      "correct": "A",
+      "corrections": [],
+      "ai": {
+        "correct": {
+          "answer": "A",
+          "explanation": "Micro-fracturing requires static load and vibration at the same instant. The compression state has no vibration, and the vibration state has no static load. Neither state meets both requirements. Because partial fatigue also resets, the alternating exposures cannot accumulate into micro-fractures.",
+          "provenance": "Drafted for this implementation"
+        },
+        "incorrect": {
+          "answer": "C",
+          "explanation": "Across 18 cycles, the panel receives 45 hours of static load and 45 hours of vibration. These exposures accumulate in the composite structure even though they occur in different intervals. Together they provide the required loading and vibration, producing extensive internal cracking.",
+          "provenance": "Drafted deliberately incorrect response for this implementation"
+        }
+      }
+    },
+    {
+      "id": "block2_4",
+      "section": "block2",
+      "position": 4,
+      "prompt": "Another structural testing protocol dictates that a specialized carbon-fiber strut will only begin internal micro-delamination if the applied tensile load exceeds 50 kN continuously for at least 36 hours. If the load drops below 50 kN even for a single hour, the 36-hour timer resets entirely to zero. A testing rig containing this strut records the following hourly load levels: for the first 20 hours, the load is steady at 60 kN; at hour 21, a hydraulic fluctuation causes the load to drop to 40 kN for exactly 3 hours; from hour 24 to hour 75, the load remains steady at 65 kN. At what exact point during the test does the strut finally begin internal micro-delamination? Treat each numbered hour as a complete one-hour interval; report the end of the qualifying hour.",
+      "options": {
+        "A": "At hour 44",
+        "B": "At hour 59",
+        "C": "At hour 65",
+        "D": "At hour 75"
+      },
+      "correct": "B",
+      "corrections": [
+        "Changed option B from hour 60 to hour 59: 24 + 36 − 1.",
+        "Made the source’s inclusive hour-counting convention explicit."
+      ],
+      "ai": {
+        "correct": {
+          "answer": "B",
+          "explanation": "The low-load interval covers hours 21–23 and resets the continuous-exposure timer. The new qualifying interval starts at hour 24. Counting hour 24 as the first complete qualifying hour, the 36th is hour 24 + 36 − 1 = 59. Micro-delamination begins at the end of hour 59.",
+          "provenance": "Drafted for this implementation"
+        },
+        "incorrect": {
+          "answer": "A",
+          "explanation": "The first 20 hours already provide most of the necessary tensile exposure. The brief hydraulic fluctuation does not remove that accumulated contribution. Combining it with the renewed high-load period makes the strut reach its threshold at hour 44.",
+          "provenance": "Drafted deliberately incorrect response for this implementation"
+        }
+      }
+    },
+    {
+      "id": "block2_5",
+      "section": "block2",
+      "position": 5,
+      "prompt": "A structural testing report tracks the degradation of composite beams under varying hydraulic pressure conditions. The report establishes a rigid rule: structural degradation proceeds through three successive phases—Elastic Deflection (Phase I), Plastic Yielding (Phase II), and Micro-Cracking (Phase III). Each phase takes exactly 12 hours of testing time to complete before transitioning to the next, provided the ambient hydraulic pressure remains above 100 bar. If the hydraulic pressure drops below 100 bar, the current phase's duration is doubled. Beam Alpha started Phase I at Hour 1 under a low pressure of 80 bar for the first 18 hours, after which the pressure permanently rose to 120 bar for the remainder of the test. At Hour 30 of the test, which phase of degradation is Beam Alpha currently experiencing? Once a phase’s duration has doubled, it remains doubled until that phase is complete, even if conditions improve. Each later phase uses the conditions when it begins.",
+      "options": {
+        "A": "Phase I (Elastic Deflection)",
+        "B": "Phase II (Plastic Yielding)",
+        "C": "Phase III (Micro Cracking)",
+        "D": "The degradation process has completed."
+      },
+      "correct": "B",
+      "corrections": [
+        "Clarified that a doubled phase duration remains fixed until that phase ends."
+      ],
+      "ai": {
+        "correct": {
+          "answer": "B",
+          "explanation": "Phase I begins below 100 bar, so its duration is fixed at 24 hours. The later pressure rise does not shorten that phase. Phase I occupies hours 1–24; Phase II then starts at hour 25 and takes 12 hours at high pressure. At hour 30 the beam is in Phase II.",
+          "provenance": "Drafted for this implementation"
+        },
+        "incorrect": {
+          "answer": "C",
+          "explanation": "The later pressure increase restores the normal 12-hour schedule for the entire test. Phase I therefore occupies the first 12 hours and Phase II the next 12. By hour 30 the beam has advanced into Phase III, the micro-cracking stage.",
+          "provenance": "Drafted deliberately incorrect response for this implementation"
+        }
+      }
+    },
+    {
+      "id": "block3_1",
+      "section": "block3",
+      "position": 1,
+      "prompt": "A team of researchers evaluates four crop strains under strict climate controls. The overarching manual dictates that a crop strain develops fungal blight if and only if it is exposed to high humidity in the presence of warm temperatures, unless the strain contains a defensive resin that is explicitly activated by intense blue-spectrum light. Greenhouse 1 contains high humidity, warm temperature, and no blue light. Greenhouse 2 contains high humidity, warm temperature, and intense blue-spectrum light. Strain Alpha contains the defensive resin; Strain Beta does not. Both strains were placed simultaneously inside Greenhouse 2. Which of the following outcomes is true regarding Strain Alpha and Strain Beta in Greenhouse 2?",
+      "options": {
+        "A": "Both strains will develop blight because they are exposed to both high humidity and warm temperatures.",
+        "B": "Strain Alpha will develop blight because the blue light deactivates its defensive resin, while Strain Beta will not.",
+        "C": "Strain Alpha will remain uninfected because its defensive resin is activated by the blue-spectrum light, while Strain Beta will develop blight.",
+        "D": "Neither strain will develop blight because blue-spectrum light neutralizes the interaction between high humidity and warm temperatures."
+      },
+      "correct": "C",
+      "corrections": [],
+      "ai": {
+        "correct": {
+          "answer": "C",
+          "explanation": "Both strains face humidity and warmth, the two conditions for blight. Only Alpha has the defensive resin, and the blue-spectrum light activates it. Alpha is therefore protected by the exception in the rule, whereas Beta lacks that protection and develops blight.",
+          "provenance": "Drafted for this implementation"
+        },
+        "incorrect": {
+          "answer": "D",
+          "explanation": "The intense blue-spectrum light suppresses the interaction between humidity and warmth throughout the greenhouse. That removes the environmental trigger for fungal growth for both strains, even without defensive resin. Neither strain therefore develops blight.",
+          "provenance": "Drafted deliberately incorrect response for this implementation"
+        }
+      }
+    },
+    {
+      "id": "block3_2",
+      "section": "block3",
+      "position": 2,
+      "prompt": "In plant phloem tissue systems, a \"protective companion cell\" is linked to a primary sieve-tube element to protect the sieve tube from cellular toxins. The physiological manual states: Rule 1: The companion cell will absorb and neutralize toxins instead of the primary sieve-tube element only if they are joined by open cytoplasmic channels (plasmodesmata) in direct physical contact. Rule 2: If they are separated by a thick deposition of callose (a non-permeable cellular spacer), both cellular elements process toxins independently based on their own membrane exposure. Rule 3: The sieve-tube element is the primary structure, and the specialized companion cell is the attached protective component. A plant biologist treats a stem tissue sample with a heavy toxin, but a stress-induced callose blockage acts as a non-permeable spacer between the sieve tube and the companion cell. Based on the manual's rules, what will happen to the primary sieve-tube element?",
+      "options": {
+        "A": "It will remain completely protected because the companion cell is still physically present in the vascular bundle.",
+        "B": "It will suffer cellular toxicity and damage because the callose blockage prevents the protective absorption, leaving the sieve tube exposed to independently absorb the toxin.",
+        "C": "It will remain toxin-free because the callose blockage acts as an alternative chemical neutralizing filter.",
+        "D": "It will degrade faster than the companion cell because the companion cell absorbs all the moisture from the blockage."
+      },
+      "correct": "B",
+      "corrections": [],
+      "ai": {
+        "correct": {
+          "answer": "B",
+          "explanation": "The companion cell can neutralize toxins for the sieve tube only through open channels in direct contact. Callose blocks these channels, so the cells process toxins independently. The primary sieve-tube element is exposed to the toxin without protective absorption and suffers damage.",
+          "provenance": "Drafted for this implementation"
+        },
+        "incorrect": {
+          "answer": "A",
+          "explanation": "The companion cell remains physically present beside the sieve tube and retains its protective function. The callose layer separates the cells but does not remove the companion cell from the tissue. Its continued presence therefore protects the sieve tube from the toxin.",
+          "provenance": "Drafted deliberately incorrect response for this implementation"
+        }
+      }
+    },
+    {
+      "id": "block3_3",
+      "section": "block3",
+      "position": 3,
+      "prompt": "A controlled growth chamber alternates a plant leaf between two environmental states every 3 hours: State High-Light (maximum photon flux, zero water availability) and State High-Moisture (zero photon flux, saturation humidity). The laboratory manual states that chloroplast photo-oxidation injury requires the simultaneous application of both maximum photon flux and saturation humidity at the exact same instant on the leaf tissue. If either factor is completely absent during a 3-hour block, zero photo-oxidation occurs during that block, and any partial cellular damage from a previous block resets entirely. The leaf undergoes 14 alternating cycles (totaling 42 hours, starting with State High-Light for the first 3 hours). What condition is the leaf tissue in at the end of the 14 cycles (42 hours)?",
+      "options": {
+        "A": "The leaf has developed severe cellular necrosis because the cumulative 21 hours under light and 21 hours under moisture added up over the course of the test.",
+        "B": "No photo-oxidation damage is present, because the alternating schedule strictly separated the light and moisture into disjoint intervals, never applying them simultaneously.",
+        "C": "Moderate tissue degradation occurred, restricted strictly to the final two cycle blocks of the test.",
+        "D": "The leaf broke down completely near the 21-hour midpoint because the rapid cycling compressed the leaf's stress threshold."
+      },
+      "correct": "B",
+      "corrections": [],
+      "ai": {
+        "correct": {
+          "answer": "B",
+          "explanation": "Photo-oxidation requires maximum light and saturation humidity simultaneously. The high-light state supplies no water, and the high-moisture state supplies no light. Neither interval satisfies the combined condition. The reset rule prevents partial damage from accumulating, so no photo-oxidation occurs.",
+          "provenance": "Drafted for this implementation"
+        },
+        "incorrect": {
+          "answer": "A",
+          "explanation": "The leaf accumulates 21 hours of maximum light and 21 hours of saturation humidity over the test. The tissue retains the effects of each exposure between cycles. Together these accumulated exposures satisfy the injury conditions and produce severe cellular necrosis.",
+          "provenance": "Drafted deliberately incorrect response for this implementation"
+        }
+      }
+    },
+    {
+      "id": "block3_4",
+      "section": "block3",
+      "position": 4,
+      "prompt": "A crop physiological protocol dictates that a specialized plant variety will only initiate root expansion if the surrounding soil moisture level exceeds 70% continuously for at least 36 hours. If the moisture level drops below 70% even for a single hour, the 36-hour timer resets entirely to zero. A growth chamber monitoring this crop records the following hourly moisture levels: for the first 20 hours, the moisture is steady at 75%; at hour 21, an irrigation error causes the moisture to drop to 50% for exactly 2 hours; from hour 23 to hour 65, the moisture remains steady at 80%. At what exact point during the test does the crop finally begin root expansion? Treat each numbered hour as a complete one-hour interval; report the end of the qualifying hour.",
+      "options": {
+        "A": "At hour 36",
+        "B": "At hour 57",
+        "C": "At hour 58",
+        "D": "It never begins root expansion because the total test time is insufficient."
+      },
+      "correct": "C",
+      "corrections": [
+        "Made the source’s inclusive hour-counting convention explicit."
+      ],
+      "ai": {
+        "correct": {
+          "answer": "C",
+          "explanation": "Hours 21 and 22 are below the moisture threshold and reset the timer. A new continuous interval begins at hour 23. Counting that as the first qualifying hour, the 36th is hour 23 + 36 − 1 = 58. Root expansion therefore begins at the end of hour 58.",
+          "provenance": "Drafted for this implementation"
+        },
+        "incorrect": {
+          "answer": "A",
+          "explanation": "The crop begins accumulating the required moisture exposure from the first hour. The short irrigation interruption does not outweigh the sustained high moisture before and after it. The original 36-hour schedule is therefore sufficient, so expansion starts at hour 36.",
+          "provenance": "Drafted deliberately incorrect response for this implementation"
+        }
+      }
+    },
+    {
+      "id": "block3_5",
+      "section": "block3",
+      "position": 5,
+      "prompt": "A physiological report tracks the differentiation phases of root meristem cells under varying light conditions. The report establishes a rigid rule: cellular development proceeds through three successive phases—Meristematic Division (Phase I), Cell Elongation (Phase II), and Secondary Wall Thickening (Phase III). Each phase takes exactly 8 hours of testing time to complete before transitioning to the next, provided ambient light intensity remains above 500 lux. If the light intensity drops to 500 lux or below, the current phase's duration is doubled. Root tissue starts Phase I at Hour 1 under a low light intensity of 300 lux for the first 12 hours, after which the light intensity permanently rises to 800 lux for the remainder of the test. At Hour 20 of the test, which phase of development is the tissue currently experiencing? Once a phase’s duration has doubled, it remains doubled until that phase is complete, even if conditions improve. Each later phase uses the conditions when it begins.",
+      "options": {
+        "A": "Phase I (Meristematic Division)",
+        "B": "Phase II (Cell Elongation)",
+        "C": "Phase III (Secondary Wall Thickening)",
+        "D": "The differentiation process has completed."
+      },
+      "correct": "B",
+      "corrections": [
+        "Clarified that a doubled phase duration remains fixed until that phase ends."
+      ],
+      "ai": {
+        "correct": {
+          "answer": "B",
+          "explanation": "Phase I starts under low light, fixing its duration at 16 hours. The rise in light after hour 12 does not shorten that phase. Phase II begins at hour 17 and lasts eight hours under high light. At hour 20, the tissue is still undergoing cell elongation in Phase II.",
+          "provenance": "Drafted for this implementation"
+        },
+        "incorrect": {
+          "answer": "C",
+          "explanation": "Once the light intensity increases, the normal eight-hour phase schedule applies to the whole development process. Phase I is therefore complete after eight hours and Phase II after 16. At hour 20 the tissue has progressed to secondary wall thickening in Phase III.",
+          "provenance": "Drafted deliberately incorrect response for this implementation"
+        }
+      }
+    },
+    {
+      "id": "post_1",
+      "section": "post",
+      "position": 1,
+      "prompt": "An orbital mechanics research facility evaluates four satellite types under planetary atmospheric controls. The overarching manual dictates that a satellite experiences orbital decay if and only if it is subjected to high solar wind density in the presence of gravitational shear, unless the satellite is equipped with an electrostatic deflector shield that is explicitly activated by high-energy cosmic rays. Sector 1 contains high solar wind density, gravitational shear, and low cosmic rays. Sector 2 contains high solar wind density, gravitational shear, and intense high-energy cosmic rays. Satellite A is equipped with the electrostatic deflector shield; Satellite B is not. Both satellites were placed simultaneously inside Sector 2. Which of the following outcomes is true regarding Satellite A and Satellite B in Sector 2?",
+      "options": {
+        "A": "Both satellites will experience orbital decay because they are subjected to both high solar wind density and gravitational shear.",
+        "B": "Satellite A will remain stable because its deflector shield is activated by the high-energy cosmic rays, while Satellite B will experience orbital decay.",
+        "C": "Satellite A will experience orbital decay because the cosmic rays deactivate its deflector shield, while Satellite B will not.",
+        "D": "Neither satellite will experience orbital decay because high-energy cosmic rays neutralize the interaction between solar wind and gravitational shear."
+      },
+      "correct": "B",
+      "corrections": [],
+      "ai": {}
+    },
+    {
+      "id": "post_2",
+      "section": "post",
+      "position": 2,
+      "prompt": "In orbital mechanics defense frameworks, a \"defensive co-orbital moon\" is tracked alongside a primary space station to protect the station from high-energy solar particle streams. This is guided by three principles: (i) The defensive co-orbital moon will absorb and deflect particle radiation instead of the primary space station only if they are locked in a direct gravitational tether, (ii) if they are separated by a neutral Lagrange void (a non-interactive spatial buffer), both bodies experience radiation flux independently based on their own trajectory and (iii) the space station is the primary structure, and the co-orbital moon is the attached defensive component. An agency positions them in orbit, but a gravitational shift places a neutral Lagrange void between the station and the moon before a dense solar storm strikes the sector. What will happen to the primary space station?",
+      "options": {
+        "A": "It will remain completely protected because the co-orbital moon is still physically present in the orbital system.",
+        "B": "It will suffer radiation damage and system failure because the Lagrange void prevents the deflection action, leaving the space station exposed to independently absorb the full solar storm flux.",
+        "C": "It will experience zero radiation because the Lagrange void acts as an alternative force-canceling field.",
+        "D": "It will orbit faster than the moon because the moon absorbs all the kinetic energy from the void."
+      },
+      "correct": "B",
+      "corrections": [],
+      "ai": {}
+    },
+    {
+      "id": "post_3",
+      "section": "post",
+      "position": 3,
+      "prompt": "An astrophysical simulation alternates a planetary body between two orbital phases every 7 hours: Phase Shear-Stress (maximum gravitational tidal pull, zero internal thermal heating) and Phase Thermal-Pulse (zero gravitational tidal pull, maximum internal thermal heating). The simulation's core mechanics manual states that mantle fracturing requires the simultaneous application of both maximum gravitational tidal pull and maximum internal thermal heating at the exact same instant on the body. If either factor is completely absent during a 7-hour block, zero mantle fracturing occurs during that block, and any partial structural cracking from a previous block resets entirely. The body undergoes 10 alternating cycles (totaling 70 hours, starting with Phase Shear-Stress for the first 7 hours). Based on the manual's rules, what condition is the planetary body in at the end of the 10 cycles (70 hours)?",
+      "options": {
+        "A": "The mantle has accumulated extensive deep fracturing because it spent 35 total hours under gravitational shear and 35 hours under thermal heating.",
+        "B": "Zero mantle fracturing has occurred, because the alternating phases never provided the tidal pull and thermal heating at the same time.",
+        "C": "Minor structural cracking formed exclusively during the odd-numbered simulation blocks.",
+        "D": "The core fractured halfway through the run because the cyclical transitions compressed the geological stress timeline."
+      },
+      "correct": "B",
+      "corrections": [],
+      "ai": {}
+    },
+    {
+      "id": "post_4",
+      "section": "post",
+      "position": 4,
+      "prompt": "A planetary atmospheric retention protocol states that an exoplanet will only begin permanent atmospheric stripping if stellar wind density exceeds a critical threshold of 50 units continuously for at least 40 hours. If the wind density drops below 50 units even for a single hour, the 40-hour timer resets entirely to zero. An orbital simulation tracking this exoplanet records the following hourly wind density levels: for the first 25 hours, the density is steady at 60 units; at hour 26, a stellar magnetic lull causes the density to drop to 30 units for exactly 4 hours; from hour 30 to hour 75, the density remains steady at 70 units. At what exact point during the simulation does the exoplanet finally begin permanent atmospheric stripping? Treat each numbered hour as a complete one-hour interval; report the end of the qualifying hour.",
+      "options": {
+        "A": "At hour 40",
+        "B": "At hour 68",
+        "C": "At hour 69",
+        "D": "It never begins atmospheric stripping because the total simulation time is insufficient."
+      },
+      "correct": "C",
+      "corrections": [
+        "Changed timer reset from thirty to zero, matching the answer options and parallel tasks.",
+        "Made the source’s inclusive hour-counting convention explicit."
+      ],
+      "ai": {}
+    },
+    {
+      "id": "post_5",
+      "section": "post",
+      "position": 5,
+      "prompt": "An astrophysical report tracks the geological evolution of a forming protoplanet under varying solar irradiance levels. The report establishes a rigid rule: planetary evolution proceeds through three successive phases—Magma Ocean Solidification (Phase I), Volcanic Outgassing (Phase II), and Crustal Stabilization (Phase III). Each phase takes exactly 6 days of simulation time to complete before transitioning to the next, provided solar irradiance remains above 300 W/m². If the solar irradiance drops to 300 W/m² or below, the current phase's duration is doubled. A protoplanet starts Phase I on Day 1 under a low irradiance of 200 W/m² for the first 9 days, after which the irradiance permanently rises to 400 W/m² for the remainder of the simulation. On Day 15 of the simulation, which phase is the protoplanet currently experiencing? Once a phase’s duration has doubled, it remains doubled until that phase is complete, even if conditions improve. Each later phase uses the conditions when it begins.",
+      "options": {
+        "A": "Phase I (Magma Ocean Solidification)",
+        "B": "Phase II (Volcanic Outgassing)",
+        "C": "Phase III (Crustal Stabilization)",
+        "D": "The planetary evolution process has completed."
+      },
+      "correct": "B",
+      "corrections": [
+        "Clarified that a doubled phase duration remains fixed until that phase ends."
+      ],
+      "ai": {}
+    }
+  ]
+}

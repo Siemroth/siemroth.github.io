@@ -1,0 +1,25 @@
+{{ extends 'global/Page.html' }}
+{{ block title }}Information and consent{{ endblock }}
+{{ block content }}
+<div class="reading">
+ <section class="panel">
+  <h2>About this study</h2>
+  <p>You are invited to take part in a study of reasoning and decision-making. You will answer 25 reasoning questions, estimate your performance, and complete a short questionnaire.</p>
+  {{ if has_ai }}<p>During part of the study, you can choose to use an AI assistant. Its answers may be incorrect.</p>{{ endif }}
+  {{ if pressure }}<p>Each question has a time limit of {{ seconds }} seconds. The questions may be challenging, and you may feel time pressure. This consent screen and the instructions are untimed.</p>{{ else }}<p>The questions may be challenging. There is no time limit for individual questions.</p>{{ endif }}
+  <h2>Your participation</h2>
+  <p>Taking part is voluntary. You can decide not to participate, or stop by closing this window and informing the researcher. Please ask the researcher any questions you have before deciding whether to take part.</p>
+  <p>The study records your answers, choices, questionnaire responses, and the timing of your actions for research. The questionnaire includes questions about your experiences and background; optional questions are marked.</p>
+  <p>The participation payment is {{ participation_fee }}, with an additional {{ endowment }} endowment and performance-related payments. The instructions on the next screen explain how payments and any charges work. If you are considering stopping early, please ask the researcher how this affects your payment and the use of responses already recorded.</p>
+ </section>
+ <section class="panel">
+  <label for="consent-confirmed"><input type="checkbox" id="consent-confirmed" name="consent_confirmed" value="yes" required> I am at least 18 years old, have read the information above, and voluntarily consent to take part and to the use of my recorded responses for research.</label>
+  {{ formfield_errors 'consent_confirmed' }}
+  {{ formfield_errors 'consent_action' }}
+ </section>
+ <div class="actions">
+  <button class="primary" name="consent_action" value="accept">I consent — continue to instructions</button>
+  <button name="consent_action" value="decline" formnovalidate>I do not consent</button>
+ </div>
+</div>
+{{ endblock }}
